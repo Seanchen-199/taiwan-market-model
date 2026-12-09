@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026/12/09 22:39",
-  "updated_ts": 1796855976,
+  "updated_at": "2026/12/09 22:40",
+  "updated_ts": 1796856028,
   "source": {
     "yahoo": "Yahoo Finance (yfinance)",
     "twse": "台灣證交所",
@@ -23,8 +23,8 @@
   "nasdaq_change": 0.16,
   "twii": 38976.81,
   "twii_change": 0.23,
-  "dxy": 104.59,
-  "dxy_change": -0.15,
+  "dxy": 104.58,
+  "dxy_change": -0.16,
   "us10y": 4.937,
   "us10y_change": -1.34,
   "date_institutional": "2026/12/09",
