@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026/12/12 00:42",
+  "updated_at": "2026/12/19 20:51",
   "model_name": "LogisticRegression",
   "freq": "weekly",
   "target": "未來4週報酬",
   "data_range": {
     "start": "2004-08-01",
-    "end": "2026-12-06",
-    "days": 1053
+    "end": "2026-12-13",
+    "days": 1054
   },
   "split": {
-    "train": 631,
+    "train": 632,
     "val": 211,
     "test": 211
   },
@@ -19,19 +19,19 @@
     "signal_level": "強空",
     "signal_emoji": "🔴🔴",
     "signal_advice": "空方訊號強烈，建議大幅減碼或空手",
-    "bull_prob": 18.7,
-    "bear_prob": 81.3,
-    "date": "2026-12-06",
+    "bull_prob": 6.1,
+    "bear_prob": 93.9,
+    "date": "2026-12-13",
     "target_desc": "未來4週（約20個交易日）方向預測"
   },
   "backtest": {
     "strategy": {
-      "cagr": 11.19,
+      "cagr": 11.46,
       "max_dd": -20.52,
-      "sharpe": 0.868,
-      "win_rate": 58.67,
-      "total_ret": 293.99,
-      "n_trades": 392
+      "sharpe": 0.886,
+      "win_rate": 58.88,
+      "total_ret": 306.4,
+      "n_trades": 394
     },
     "buyhold": {
       "cagr": 5.15,
@@ -45,121 +45,121 @@
   "factor_importance": [
     {
       "name": "W_MACD_hist_lag4",
-      "importance": 0.31615,
+      "importance": 0.31474,
       "is_core": false,
-      "pct": 10.0
+      "pct": 9.9
     },
     {
       "name": "top10_net",
-      "importance": 0.28664,
+      "importance": 0.2856,
       "is_core": true,
-      "pct": 9.1
+      "pct": 9.0
     },
     {
       "name": "W_RSI14",
-      "importance": 0.26049,
+      "importance": 0.25333,
       "is_core": false,
-      "pct": 8.2
+      "pct": 8.0
     },
     {
       "name": "US10Y_ret4",
-      "importance": 0.17964,
+      "importance": 0.18215,
       "is_core": true,
       "pct": 5.7
     },
     {
       "name": "DXY_ret4",
-      "importance": 0.15565,
+      "importance": 0.15316,
       "is_core": true,
-      "pct": 4.9
+      "pct": 4.8
     },
     {
       "name": "SOX_ret1",
-      "importance": 0.14762,
+      "importance": 0.14648,
       "is_core": true,
-      "pct": 4.7
+      "pct": 4.6
     },
     {
       "name": "foreign_net_bil_ret1_lag4",
-      "importance": 0.13572,
+      "importance": 0.1366,
       "is_core": true,
       "pct": 4.3
     },
     {
       "name": "W_MACD_hist",
-      "importance": 0.11222,
+      "importance": 0.12107,
       "is_core": false,
-      "pct": 3.5
+      "pct": 3.8
     },
     {
       "name": "US10Y_ret1_lag4",
-      "importance": 0.10684,
+      "importance": 0.10676,
       "is_core": true,
       "pct": 3.4
     },
     {
       "name": "foreign_net_bil_ret4",
-      "importance": 0.09858,
+      "importance": 0.09776,
       "is_core": true,
       "pct": 3.1
     },
     {
-      "name": "foreign_net_bil_ret1",
-      "importance": 0.09364,
+      "name": "USDTWD_ret4",
+      "importance": 0.09672,
+      "is_core": true,
+      "pct": 3.1
+    },
+    {
+      "name": "SOX_ret4",
+      "importance": 0.09517,
       "is_core": true,
       "pct": 3.0
     },
     {
-      "name": "USDTWD_ret4",
-      "importance": 0.09287,
+      "name": "foreign_net_bil_ret1",
+      "importance": 0.09366,
       "is_core": true,
-      "pct": 2.9
-    },
-    {
-      "name": "SOX_ret4",
-      "importance": 0.09217,
-      "is_core": true,
-      "pct": 2.9
+      "pct": 3.0
     },
     {
       "name": "DXY_ret1_lag4",
-      "importance": 0.08441,
+      "importance": 0.08566,
       "is_core": true,
       "pct": 2.7
     },
     {
       "name": "invest_net_bil_ret1_lag4",
-      "importance": 0.07752,
+      "importance": 0.07725,
       "is_core": true,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "USDTWD_ret1_lag4",
-      "importance": 0.07231,
+      "importance": 0.07275,
       "is_core": true,
       "pct": 2.3
     },
     {
-      "name": "TWII_ret1_lag1",
-      "importance": 0.06845,
-      "is_core": true,
-      "pct": 2.2
-    },
-    {
-      "name": "invest_net_bil_ret1_lag2",
-      "importance": 0.06287,
+      "name": "SOX_ret1_lag4",
+      "importance": 0.06468,
       "is_core": true,
       "pct": 2.0
     },
     {
-      "name": "SOX_ret1_lag4",
-      "importance": 0.06156,
+      "name": "invest_net_bil_ret1_lag2",
+      "importance": 0.06238,
       "is_core": true,
-      "pct": 1.9
+      "pct": 2.0
+    },
+    {
+      "name": "TWII_ret1_lag1",
+      "importance": 0.06201,
+      "is_core": true,
+      "pct": 2.0
     },
     {
       "name": "invest_net_bil_ret1",
-      "importance": 0.05733,
+      "importance": 0.0576,
       "is_core": true,
       "pct": 1.8
     }
@@ -167,1274 +167,1274 @@
   "equity_curve": [
     {
       "date": "2020-07-12",
-      "strategy": 1.836,
+      "strategy": 1.8939,
       "buyhold": 1.0227
     },
     {
       "date": "2020-07-26",
-      "strategy": 1.836,
+      "strategy": 1.8939,
       "buyhold": 1.0439
     },
     {
       "date": "2020-08-02",
-      "strategy": 1.836,
+      "strategy": 1.8939,
       "buyhold": 1.1001
     },
     {
       "date": "2020-08-09",
-      "strategy": 1.836,
+      "strategy": 1.8939,
       "buyhold": 1.1091
     },
     {
       "date": "2020-08-23",
-      "strategy": 1.836,
+      "strategy": 1.8939,
       "buyhold": 1.091
     },
     {
       "date": "2020-08-30",
-      "strategy": 1.836,
+      "strategy": 1.8939,
       "buyhold": 1.0985
     },
     {
       "date": "2020-09-06",
-      "strategy": 1.836,
+      "strategy": 1.8939,
       "buyhold": 1.0884
     },
     {
       "date": "2020-09-20",
-      "strategy": 1.836,
+      "strategy": 1.8939,
       "buyhold": 1.11
     },
     {
       "date": "2020-09-27",
-      "strategy": 1.836,
+      "strategy": 1.8939,
       "buyhold": 1.061
     },
     {
       "date": "2020-10-04",
-      "strategy": 1.836,
+      "strategy": 1.8939,
       "buyhold": 1.0857
     },
     {
       "date": "2020-10-18",
-      "strategy": 1.8509,
+      "strategy": 1.9092,
       "buyhold": 1.076
     },
     {
       "date": "2020-10-25",
-      "strategy": 1.8509,
+      "strategy": 1.9092,
       "buyhold": 1.0847
     },
     {
       "date": "2020-11-01",
-      "strategy": 1.9173,
+      "strategy": 1.9777,
       "buyhold": 1.053
     },
     {
       "date": "2020-11-15",
-      "strategy": 2.0007,
+      "strategy": 2.0637,
       "buyhold": 1.0782
     },
     {
       "date": "2020-11-22",
-      "strategy": 2.0121,
+      "strategy": 2.0755,
       "buyhold": 1.1251
     },
     {
       "date": "2020-11-29",
-      "strategy": 2.0121,
+      "strategy": 2.0755,
       "buyhold": 1.1315
     },
     {
       "date": "2020-12-13",
-      "strategy": 2.0028,
+      "strategy": 2.0659,
       "buyhold": 1.1455
     },
     {
       "date": "2020-12-20",
-      "strategy": 2.0155,
+      "strategy": 2.079,
       "buyhold": 1.1402
     },
     {
       "date": "2020-12-27",
-      "strategy": 2.0604,
+      "strategy": 2.1253,
       "buyhold": 1.1474
     },
     {
       "date": "2021-01-10",
-      "strategy": 2.0604,
+      "strategy": 2.1253,
       "buyhold": 1.238
     },
     {
       "date": "2021-01-17",
-      "strategy": 2.1515,
+      "strategy": 2.2193,
       "buyhold": 1.2691
     },
     {
       "date": "2021-01-24",
-      "strategy": 2.0067,
+      "strategy": 2.0699,
       "buyhold": 1.3252
     },
     {
       "date": "2021-02-07",
-      "strategy": 2.0067,
+      "strategy": 2.0699,
       "buyhold": 1.3935
     },
     {
       "date": "2021-02-14",
-      "strategy": 2.067,
+      "strategy": 2.1321,
       "buyhold": 1.3935
     },
     {
       "date": "2021-02-21",
-      "strategy": 1.9859,
+      "strategy": 2.0484,
       "buyhold": 1.4353
     },
     {
       "date": "2021-03-07",
-      "strategy": 2.0355,
+      "strategy": 2.0996,
       "buyhold": 1.4197
     },
     {
       "date": "2021-03-14",
-      "strategy": 1.9987,
+      "strategy": 2.0616,
       "buyhold": 1.4552
     },
     {
       "date": "2021-03-21",
-      "strategy": 2.022,
+      "strategy": 2.0857,
       "buyhold": 1.4289
     },
     {
       "date": "2021-04-04",
-      "strategy": 2.0547,
+      "strategy": 2.1195,
       "buyhold": 1.4438
     },
     {
       "date": "2021-04-11",
-      "strategy": 2.0741,
+      "strategy": 2.1394,
       "buyhold": 1.4672
     },
     {
       "date": "2021-04-18",
-      "strategy": 2.0726,
+      "strategy": 2.1379,
       "buyhold": 1.481
     },
     {
       "date": "2021-05-02",
-      "strategy": 2.0726,
+      "strategy": 2.1379,
       "buyhold": 1.4964
     },
     {
       "date": "2021-05-09",
-      "strategy": 1.9173,
+      "strategy": 1.9776,
       "buyhold": 1.4836
     },
     {
       "date": "2021-05-16",
-      "strategy": 1.9173,
+      "strategy": 1.9776,
       "buyhold": 1.3724
     },
     {
       "date": "2021-05-30",
-      "strategy": 1.9335,
+      "strategy": 1.9944,
       "buyhold": 1.4082
     },
     {
       "date": "2021-06-06",
-      "strategy": 1.9497,
+      "strategy": 2.0111,
       "buyhold": 1.4201
     },
     {
       "date": "2021-06-13",
-      "strategy": 1.9483,
+      "strategy": 2.0097,
       "buyhold": 1.432
     },
     {
       "date": "2021-06-27",
-      "strategy": 1.9675,
+      "strategy": 2.0295,
       "buyhold": 1.4211
     },
     {
       "date": "2021-07-04",
-      "strategy": 1.9597,
+      "strategy": 2.0214,
       "buyhold": 1.4352
     },
     {
       "date": "2021-07-11",
-      "strategy": 1.9903,
+      "strategy": 2.053,
       "buyhold": 1.4295
     },
     {
       "date": "2021-07-25",
-      "strategy": 1.9671,
+      "strategy": 2.0291,
       "buyhold": 1.4101
     },
     {
       "date": "2021-08-01",
-      "strategy": 1.9671,
+      "strategy": 2.0291,
       "buyhold": 1.3937
     },
     {
       "date": "2021-08-08",
-      "strategy": 1.9671,
+      "strategy": 2.0291,
       "buyhold": 1.4218
     },
     {
       "date": "2021-08-22",
-      "strategy": 2.0785,
+      "strategy": 2.1439,
       "buyhold": 1.3705
     },
     {
       "date": "2021-08-29",
-      "strategy": 2.1349,
+      "strategy": 2.2021,
       "buyhold": 1.448
     },
     {
       "date": "2021-09-05",
-      "strategy": 2.1356,
+      "strategy": 2.2029,
       "buyhold": 1.4873
     },
     {
       "date": "2021-09-19",
-      "strategy": 2.1356,
+      "strategy": 2.2029,
       "buyhold": 1.4722
     },
     {
       "date": "2021-09-26",
-      "strategy": 2.0485,
+      "strategy": 2.113,
       "buyhold": 1.4632
     },
     {
       "date": "2021-10-03",
-      "strategy": 2.0523,
+      "strategy": 2.1169,
       "buyhold": 1.4035
     },
     {
       "date": "2021-10-17",
-      "strategy": 2.0561,
+      "strategy": 2.1208,
       "buyhold": 1.425
     },
     {
       "date": "2021-10-24",
-      "strategy": 2.0455,
+      "strategy": 2.1099,
       "buyhold": 1.4276
     },
     {
       "date": "2021-10-31",
-      "strategy": 2.0455,
+      "strategy": 2.1099,
       "buyhold": 1.4203
     },
     {
       "date": "2021-11-14",
-      "strategy": 2.0909,
+      "strategy": 2.1568,
       "buyhold": 1.4367
     },
     {
       "date": "2021-11-21",
-      "strategy": 2.0228,
+      "strategy": 2.0865,
       "buyhold": 1.4686
     },
     {
       "date": "2021-11-28",
-      "strategy": 2.0755,
+      "strategy": 2.1409,
       "buyhold": 1.4208
     },
     {
       "date": "2021-12-12",
-      "strategy": 2.0748,
+      "strategy": 2.1402,
       "buyhold": 1.4228
     },
     {
       "date": "2021-12-19",
-      "strategy": 2.0916,
+      "strategy": 2.1575,
       "buyhold": 1.4223
     },
     {
       "date": "2021-12-26",
-      "strategy": 2.1274,
+      "strategy": 2.1945,
       "buyhold": 1.4338
     },
     {
       "date": "2022-01-09",
-      "strategy": 2.1811,
+      "strategy": 2.2498,
       "buyhold": 1.4446
     },
     {
       "date": "2022-01-16",
-      "strategy": 2.1155,
+      "strategy": 2.1822,
       "buyhold": 1.4811
     },
     {
       "date": "2022-01-23",
-      "strategy": 2.0992,
+      "strategy": 2.1653,
       "buyhold": 1.4365
     },
     {
       "date": "2022-02-06",
-      "strategy": 2.0992,
+      "strategy": 2.1653,
       "buyhold": 1.4365
     },
     {
       "date": "2022-02-13",
-      "strategy": 2.0992,
+      "strategy": 2.1653,
       "buyhold": 1.4711
     },
     {
       "date": "2022-02-20",
-      "strategy": 2.0992,
+      "strategy": 2.1653,
       "buyhold": 1.4624
     },
     {
       "date": "2022-03-06",
-      "strategy": 2.0992,
+      "strategy": 2.1653,
       "buyhold": 1.4619
     },
     {
       "date": "2022-03-13",
-      "strategy": 2.0992,
+      "strategy": 2.1653,
       "buyhold": 1.4191
     },
     {
       "date": "2022-03-20",
-      "strategy": 2.0992,
+      "strategy": 2.1653,
       "buyhold": 1.4371
     },
     {
       "date": "2022-04-03",
-      "strategy": 2.0624,
+      "strategy": 2.1274,
       "buyhold": 1.4241
     },
     {
       "date": "2022-04-10",
-      "strategy": 2.0272,
+      "strategy": 2.091,
       "buyhold": 1.3991
     },
     {
       "date": "2022-04-17",
-      "strategy": 2.0172,
+      "strategy": 2.0807,
       "buyhold": 1.3752
     },
     {
       "date": "2022-05-01",
-      "strategy": 1.9843,
+      "strategy": 2.0468,
       "buyhold": 1.3454
     },
     {
       "date": "2022-05-08",
-      "strategy": 1.9169,
+      "strategy": 1.9773,
       "buyhold": 1.3235
     },
     {
       "date": "2022-05-15",
-      "strategy": 1.953,
+      "strategy": 2.0145,
       "buyhold": 1.2786
     },
     {
       "date": "2022-05-29",
-      "strategy": 1.9888,
+      "strategy": 2.0514,
       "buyhold": 1.2873
     },
     {
       "date": "2022-06-05",
-      "strategy": 1.9779,
+      "strategy": 2.0402,
       "buyhold": 1.3109
     },
     {
       "date": "2022-06-12",
-      "strategy": 1.8806,
+      "strategy": 1.9398,
       "buyhold": 1.3037
     },
     {
       "date": "2022-06-26",
-      "strategy": 1.7756,
+      "strategy": 1.8315,
       "buyhold": 1.2746
     },
     {
       "date": "2022-07-03",
-      "strategy": 1.8026,
+      "strategy": 1.8594,
       "buyhold": 1.2034
     },
     {
       "date": "2022-07-10",
-      "strategy": 1.8384,
+      "strategy": 1.8963,
       "buyhold": 1.2217
     },
     {
       "date": "2022-07-24",
-      "strategy": 1.8573,
+      "strategy": 1.9158,
       "buyhold": 1.255
     },
     {
       "date": "2022-07-31",
-      "strategy": 1.8846,
+      "strategy": 1.944,
       "buyhold": 1.2679
     },
     {
       "date": "2022-08-07",
-      "strategy": 1.9051,
+      "strategy": 1.9651,
       "buyhold": 1.2865
     },
     {
       "date": "2022-08-21",
-      "strategy": 1.8746,
+      "strategy": 1.9336,
       "buyhold": 1.2945
     },
     {
       "date": "2022-08-28",
-      "strategy": 1.7852,
+      "strategy": 1.8414,
       "buyhold": 1.2738
     },
     {
       "date": "2022-09-04",
-      "strategy": 1.7852,
+      "strategy": 1.8414,
       "buyhold": 1.213
     },
     {
       "date": "2022-09-18",
-      "strategy": 1.7852,
+      "strategy": 1.8414,
       "buyhold": 1.2082
     },
     {
       "date": "2022-09-25",
-      "strategy": 1.7852,
+      "strategy": 1.8414,
       "buyhold": 1.1776
     },
     {
       "date": "2022-10-02",
-      "strategy": 1.7852,
+      "strategy": 1.8414,
       "buyhold": 1.1105
     },
     {
       "date": "2022-10-16",
-      "strategy": 1.7335,
+      "strategy": 1.7881,
       "buyhold": 1.065
     },
     {
       "date": "2022-10-23",
-      "strategy": 1.7335,
+      "strategy": 1.7881,
       "buyhold": 1.0342
     },
     {
       "date": "2022-10-30",
-      "strategy": 1.7335,
+      "strategy": 1.7881,
       "buyhold": 1.0222
     },
     {
       "date": "2022-11-13",
-      "strategy": 1.817,
+      "strategy": 1.8742,
       "buyhold": 1.1271
     },
     {
       "date": "2022-11-20",
-      "strategy": 1.817,
+      "strategy": 1.8742,
       "buyhold": 1.1814
     },
     {
       "date": "2022-11-27",
-      "strategy": 1.8263,
+      "strategy": 1.8839,
       "buyhold": 1.2067
     },
     {
       "date": "2022-12-11",
-      "strategy": 1.7946,
+      "strategy": 1.8511,
       "buyhold": 1.1831
     },
     {
       "date": "2022-12-18",
-      "strategy": 1.7581,
+      "strategy": 1.8134,
       "buyhold": 1.1625
     },
     {
       "date": "2022-12-25",
-      "strategy": 1.7581,
+      "strategy": 1.8134,
       "buyhold": 1.1388
     },
     {
       "date": "2023-01-08",
-      "strategy": 1.843,
+      "strategy": 1.901,
       "buyhold": 1.1554
     },
     {
       "date": "2023-01-15",
-      "strategy": 1.8571,
+      "strategy": 1.9156,
       "buyhold": 1.2112
     },
     {
       "date": "2023-01-22",
-      "strategy": 1.8571,
+      "strategy": 1.9156,
       "buyhold": 1.2205
     },
     {
       "date": "2023-02-05",
-      "strategy": 1.8571,
+      "strategy": 1.9156,
       "buyhold": 1.2786
     },
     {
       "date": "2023-02-12",
-      "strategy": 1.8226,
+      "strategy": 1.88,
       "buyhold": 1.2786
     },
     {
       "date": "2023-02-19",
-      "strategy": 1.8234,
+      "strategy": 1.8808,
       "buyhold": 1.2548
     },
     {
       "date": "2023-03-05",
-      "strategy": 1.8073,
+      "strategy": 1.8642,
       "buyhold": 1.2606
     },
     {
       "date": "2023-03-12",
-      "strategy": 1.8172,
+      "strategy": 1.8745,
       "buyhold": 1.2496
     },
     {
       "date": "2023-03-19",
-      "strategy": 1.8172,
+      "strategy": 1.8745,
       "buyhold": 1.2564
     },
     {
       "date": "2023-04-02",
-      "strategy": 1.8083,
+      "strategy": 1.8652,
       "buyhold": 1.2502
     },
     {
       "date": "2023-04-09",
-      "strategy": 1.803,
+      "strategy": 1.8598,
       "buyhold": 1.2441
     },
     {
       "date": "2023-04-16",
-      "strategy": 1.7724,
+      "strategy": 1.8282,
       "buyhold": 1.2405
     },
     {
       "date": "2023-04-30",
-      "strategy": 1.7784,
+      "strategy": 1.8345,
       "buyhold": 1.2279
     },
     {
       "date": "2023-05-07",
-      "strategy": 1.7694,
+      "strategy": 1.8251,
       "buyhold": 1.2321
     },
     {
       "date": "2023-05-14",
-      "strategy": 1.8494,
+      "strategy": 1.9077,
       "buyhold": 1.2258
     },
     {
       "date": "2023-05-28",
-      "strategy": 1.8612,
+      "strategy": 1.9198,
       "buyhold": 1.2604
     },
     {
       "date": "2023-06-04",
-      "strategy": 1.8766,
+      "strategy": 1.9357,
       "buyhold": 1.2684
     },
     {
       "date": "2023-06-11",
-      "strategy": 1.9316,
+      "strategy": 1.9925,
       "buyhold": 1.2789
     },
     {
       "date": "2023-06-25",
-      "strategy": 1.9102,
+      "strategy": 1.9703,
       "buyhold": 1.2692
     },
     {
       "date": "2023-07-02",
-      "strategy": 1.8895,
+      "strategy": 1.949,
       "buyhold": 1.2551
     },
     {
       "date": "2023-07-09",
-      "strategy": 1.9568,
+      "strategy": 2.0184,
       "buyhold": 1.2414
     },
     {
       "date": "2023-07-23",
-      "strategy": 1.9922,
+      "strategy": 2.0549,
       "buyhold": 1.2115
     },
     {
       "date": "2023-07-30",
-      "strategy": 1.9576,
+      "strategy": 2.0192,
       "buyhold": 1.2334
     },
     {
       "date": "2023-08-06",
-      "strategy": 1.9429,
+      "strategy": 2.0041,
       "buyhold": 1.212
     },
     {
       "date": "2023-08-20",
-      "strategy": 1.9539,
+      "strategy": 2.0155,
       "buyhold": 1.1884
     },
     {
       "date": "2023-08-27",
-      "strategy": 1.9751,
+      "strategy": 2.0373,
       "buyhold": 1.1952
     },
     {
       "date": "2023-09-03",
-      "strategy": 1.95,
+      "strategy": 2.0114,
       "buyhold": 1.2081
     },
     {
       "date": "2023-09-17",
-      "strategy": 1.95,
+      "strategy": 2.0114,
       "buyhold": 1.2378
     },
     {
       "date": "2023-09-24",
-      "strategy": 1.95,
+      "strategy": 2.0114,
       "buyhold": 1.1921
     },
     {
       "date": "2023-10-01",
-      "strategy": 1.9731,
+      "strategy": 2.0352,
       "buyhold": 1.1921
     },
     {
       "date": "2023-10-15",
-      "strategy": 1.949,
+      "strategy": 2.0103,
       "buyhold": 1.2195
     },
     {
       "date": "2023-10-22",
-      "strategy": 1.9008,
+      "strategy": 1.9607,
       "buyhold": 1.2046
     },
     {
       "date": "2023-10-29",
-      "strategy": 1.9497,
+      "strategy": 2.0111,
       "buyhold": 1.1748
     },
     {
       "date": "2023-11-12",
-      "strategy": 2.0151,
+      "strategy": 2.0786,
       "buyhold": 1.187
     },
     {
       "date": "2023-11-19",
-      "strategy": 2.0151,
+      "strategy": 2.0786,
       "buyhold": 1.2268
     },
     {
       "date": "2023-11-26",
-      "strategy": 2.0151,
+      "strategy": 2.0786,
       "buyhold": 1.2286
     },
     {
       "date": "2023-12-10",
-      "strategy": 2.0151,
+      "strategy": 2.0786,
       "buyhold": 1.2216
     },
     {
       "date": "2023-12-17",
-      "strategy": 2.0038,
+      "strategy": 2.0669,
       "buyhold": 1.2463
     },
     {
       "date": "2023-12-24",
-      "strategy": 2.0415,
+      "strategy": 2.1058,
       "buyhold": 1.2394
     },
     {
       "date": "2024-01-07",
-      "strategy": 2.0492,
+      "strategy": 2.1138,
       "buyhold": 1.2092
     },
     {
       "date": "2024-01-14",
-      "strategy": 2.0492,
+      "strategy": 2.1138,
       "buyhold": 1.2137
     },
     {
       "date": "2024-01-21",
-      "strategy": 2.0916,
+      "strategy": 2.1575,
       "buyhold": 1.2444
     },
     {
       "date": "2024-02-04",
-      "strategy": 2.0916,
+      "strategy": 2.1575,
       "buyhold": 1.2393
     },
     {
       "date": "2024-02-11",
-      "strategy": 2.1739,
+      "strategy": 2.2424,
       "buyhold": 1.2471
     },
     {
       "date": "2024-02-18",
-      "strategy": 2.1739,
+      "strategy": 2.2424,
       "buyhold": 1.2962
     },
     {
       "date": "2024-03-03",
-      "strategy": 2.3513,
+      "strategy": 2.4253,
       "buyhold": 1.2876
     },
     {
       "date": "2024-03-10",
-      "strategy": 2.3292,
+      "strategy": 2.4026,
       "buyhold": 1.3927
     },
     {
       "date": "2024-03-17",
-      "strategy": 2.3932,
+      "strategy": 2.4685,
       "buyhold": 1.3796
     },
     {
       "date": "2024-03-31",
-      "strategy": 2.4045,
+      "strategy": 2.4803,
       "buyhold": 1.3849
     },
     {
       "date": "2024-04-07",
-      "strategy": 2.4584,
+      "strategy": 2.5358,
       "buyhold": 1.3915
     },
     {
       "date": "2024-04-14",
-      "strategy": 2.2885,
+      "strategy": 2.3606,
       "buyhold": 1.4226
     },
     {
       "date": "2024-04-28",
-      "strategy": 2.3024,
+      "strategy": 2.375,
       "buyhold": 1.4707
     },
     {
       "date": "2024-05-05",
-      "strategy": 2.3714,
+      "strategy": 2.4461,
       "buyhold": 1.4797
     },
     {
       "date": "2024-05-12",
-      "strategy": 2.3714,
+      "strategy": 2.4461,
       "buyhold": 1.524
     },
     {
       "date": "2024-05-26",
-      "strategy": 2.3075,
+      "strategy": 2.3801,
       "buyhold": 1.5545
     },
     {
       "date": "2024-06-02",
-      "strategy": 2.4027,
+      "strategy": 2.4783,
       "buyhold": 1.5126
     },
     {
       "date": "2024-06-09",
-      "strategy": 2.5021,
+      "strategy": 2.5809,
       "buyhold": 1.575
     },
     {
       "date": "2024-06-23",
-      "strategy": 2.4735,
+      "strategy": 2.5514,
       "buyhold": 1.6502
     },
     {
       "date": "2024-06-30",
-      "strategy": 2.5445,
+      "strategy": 2.6246,
       "buyhold": 1.6314
     },
     {
       "date": "2024-07-07",
-      "strategy": 2.6049,
+      "strategy": 2.6869,
       "buyhold": 1.6782
     },
     {
       "date": "2024-07-21",
-      "strategy": 2.5035,
+      "strategy": 2.5823,
       "buyhold": 1.6001
     },
     {
       "date": "2024-07-28",
-      "strategy": 2.4433,
+      "strategy": 2.5203,
       "buyhold": 1.5378
     },
     {
       "date": "2024-08-04",
-      "strategy": 2.4594,
+      "strategy": 2.5369,
       "buyhold": 1.5008
     },
     {
       "date": "2024-08-18",
-      "strategy": 2.4266,
+      "strategy": 2.503,
       "buyhold": 1.5653
     },
     {
       "date": "2024-08-25",
-      "strategy": 2.4319,
+      "strategy": 2.5085,
       "buyhold": 1.5444
     },
     {
       "date": "2024-09-01",
-      "strategy": 2.3434,
+      "strategy": 2.4172,
       "buyhold": 1.5478
     },
     {
       "date": "2024-09-15",
-      "strategy": 2.3966,
+      "strategy": 2.4721,
       "buyhold": 1.5801
     },
     {
       "date": "2024-09-22",
-      "strategy": 2.4813,
+      "strategy": 2.5595,
       "buyhold": 1.616
     },
     {
       "date": "2024-09-29",
-      "strategy": 2.4117,
+      "strategy": 2.4877,
       "buyhold": 1.6731
     },
     {
       "date": "2024-10-13",
-      "strategy": 2.4864,
+      "strategy": 2.5647,
       "buyhold": 1.751
     },
     {
       "date": "2024-10-20",
-      "strategy": 2.4651,
+      "strategy": 2.5427,
       "buyhold": 1.8052
     },
     {
       "date": "2024-10-27",
-      "strategy": 2.391,
+      "strategy": 2.4663,
       "buyhold": 1.7897
     },
     {
       "date": "2024-11-10",
-      "strategy": 2.391,
+      "strategy": 2.4663,
       "buyhold": 1.8696
     },
     {
       "date": "2024-11-17",
-      "strategy": 2.391,
+      "strategy": 2.4663,
       "buyhold": 1.8071
     },
     {
       "date": "2024-11-24",
-      "strategy": 2.391,
+      "strategy": 2.4663,
       "buyhold": 1.8137
     },
     {
       "date": "2024-12-08",
-      "strategy": 2.391,
+      "strategy": 2.4663,
       "buyhold": 1.896
     },
     {
       "date": "2024-12-15",
-      "strategy": 2.358,
+      "strategy": 2.4322,
       "buyhold": 1.8917
     },
     {
       "date": "2024-12-22",
-      "strategy": 2.4351,
+      "strategy": 2.5118,
       "buyhold": 1.8655
     },
     {
       "date": "2025-01-05",
-      "strategy": 2.4724,
+      "strategy": 2.5502,
       "buyhold": 1.8383
     },
     {
       "date": "2025-01-12",
-      "strategy": 2.4725,
+      "strategy": 2.5504,
       "buyhold": 1.8665
     },
     {
       "date": "2025-01-19",
-      "strategy": 2.4725,
+      "strategy": 2.5504,
       "buyhold": 1.8666
     },
     {
       "date": "2025-02-02",
-      "strategy": 2.4725,
+      "strategy": 2.5504,
       "buyhold": 1.8666
     },
     {
       "date": "2025-02-09",
-      "strategy": 2.4725,
+      "strategy": 2.5504,
       "buyhold": 1.8411
     },
     {
       "date": "2025-02-16",
-      "strategy": 2.4725,
+      "strategy": 2.5504,
       "buyhold": 1.7989
     },
     {
       "date": "2025-03-02",
-      "strategy": 2.4725,
+      "strategy": 2.5504,
       "buyhold": 1.7494
     },
     {
       "date": "2025-03-09",
-      "strategy": 2.4725,
+      "strategy": 2.5504,
       "buyhold": 1.6935
     },
     {
       "date": "2025-03-16",
-      "strategy": 2.5061,
+      "strategy": 2.585,
       "buyhold": 1.6403
     },
     {
       "date": "2025-03-30",
-      "strategy": 2.4613,
+      "strategy": 2.5389,
       "buyhold": 1.6067
     },
     {
       "date": "2025-04-06",
-      "strategy": 2.3012,
+      "strategy": 2.3737,
       "buyhold": 1.578
     },
     {
       "date": "2025-04-13",
-      "strategy": 2.2502,
+      "strategy": 2.321,
       "buyhold": 1.4753
     },
     {
       "date": "2025-04-27",
-      "strategy": 2.3554,
+      "strategy": 2.4296,
       "buyhold": 1.5198
     },
     {
       "date": "2025-05-04",
-      "strategy": 2.3723,
+      "strategy": 2.4471,
       "buyhold": 1.5909
     },
     {
       "date": "2025-05-11",
-      "strategy": 2.3723,
+      "strategy": 2.4471,
       "buyhold": 1.6023
     },
     {
       "date": "2025-05-25",
-      "strategy": 2.3579,
+      "strategy": 2.4322,
       "buyhold": 1.5835
     },
     {
       "date": "2025-06-01",
-      "strategy": 2.3868,
+      "strategy": 2.4619,
       "buyhold": 1.5739
     },
     {
       "date": "2025-06-08",
-      "strategy": 2.4747,
+      "strategy": 2.5526,
       "buyhold": 1.5931
     },
     {
       "date": "2025-06-22",
-      "strategy": 2.541,
+      "strategy": 2.621,
       "buyhold": 1.5887
     },
     {
       "date": "2025-06-29",
-      "strategy": 2.571,
+      "strategy": 2.6519,
       "buyhold": 1.6312
     },
     {
       "date": "2025-07-06",
-      "strategy": 2.571,
+      "strategy": 2.6519,
       "buyhold": 1.6505
     },
     {
       "date": "2025-07-20",
-      "strategy": 2.571,
+      "strategy": 2.6519,
       "buyhold": 1.7113
     },
     {
       "date": "2025-07-27",
-      "strategy": 2.571,
+      "strategy": 2.6519,
       "buyhold": 1.705
     },
     {
       "date": "2025-08-03",
-      "strategy": 2.571,
+      "strategy": 2.6519,
       "buyhold": 1.7117
     },
     {
       "date": "2025-08-17",
-      "strategy": 2.5032,
+      "strategy": 2.5821,
       "buyhold": 1.7345
     },
     {
       "date": "2025-08-24",
-      "strategy": 2.5395,
+      "strategy": 2.6195,
       "buyhold": 1.6888
     },
     {
       "date": "2025-08-31",
-      "strategy": 2.5564,
+      "strategy": 2.637,
       "buyhold": 1.7133
     },
     {
       "date": "2025-09-14",
-      "strategy": 2.6021,
+      "strategy": 2.684,
       "buyhold": 1.8154
     },
     {
       "date": "2025-09-21",
-      "strategy": 2.6135,
+      "strategy": 2.6958,
       "buyhold": 1.8478
     },
     {
       "date": "2025-09-28",
-      "strategy": 2.7413,
+      "strategy": 2.8277,
       "buyhold": 1.856
     },
     {
       "date": "2025-10-12",
-      "strategy": 2.7413,
+      "strategy": 2.8277,
       "buyhold": 1.9039
     },
     {
       "date": "2025-10-19",
-      "strategy": 2.7546,
+      "strategy": 2.8413,
       "buyhold": 1.9178
     },
     {
       "date": "2025-10-26",
-      "strategy": 2.8606,
+      "strategy": 2.9507,
       "buyhold": 1.927
     },
     {
       "date": "2025-11-09",
-      "strategy": 2.8606,
+      "strategy": 2.9507,
       "buyhold": 1.8616
     },
     {
       "date": "2025-11-16",
-      "strategy": 2.8606,
+      "strategy": 2.9507,
       "buyhold": 1.8363
     },
     {
       "date": "2025-11-23",
-      "strategy": 2.8606,
+      "strategy": 2.9507,
       "buyhold": 1.7812
     },
     {
       "date": "2025-12-07",
-      "strategy": 2.8925,
+      "strategy": 2.9836,
       "buyhold": 1.7926
     },
     {
       "date": "2025-12-14",
-      "strategy": 2.8492,
+      "strategy": 2.939,
       "buyhold": 1.8126
     },
     {
       "date": "2025-12-21",
-      "strategy": 2.9358,
+      "strategy": 3.0283,
       "buyhold": 1.7855
     },
     {
       "date": "2026-01-04",
-      "strategy": 3.063,
+      "strategy": 3.1595,
       "buyhold": 1.8562
     },
     {
       "date": "2026-01-11",
-      "strategy": 3.063,
+      "strategy": 3.1595,
       "buyhold": 1.9366
     },
     {
       "date": "2026-01-18",
-      "strategy": 3.117,
+      "strategy": 3.2152,
       "buyhold": 1.9962
     },
     {
       "date": "2026-02-01",
-      "strategy": 3.087,
+      "strategy": 3.1842,
       "buyhold": 2.0059
     },
     {
       "date": "2026-02-08",
-      "strategy": 3.3145,
+      "strategy": 3.4189,
       "buyhold": 1.9865
     },
     {
       "date": "2026-02-15",
-      "strategy": 3.3145,
+      "strategy": 3.4189,
       "buyhold": 2.133
     },
     {
       "date": "2026-03-01",
-      "strategy": 3.3145,
+      "strategy": 3.4189,
       "buyhold": 2.2421
     },
     {
       "date": "2026-03-08",
-      "strategy": 3.3145,
+      "strategy": 3.4189,
       "buyhold": 2.1233
     },
     {
       "date": "2026-03-15",
-      "strategy": 3.3145,
+      "strategy": 3.4189,
       "buyhold": 2.0984
     },
     {
       "date": "2026-03-29",
-      "strategy": 3.2681,
+      "strategy": 3.371,
       "buyhold": 2.0736
     },
     {
       "date": "2026-04-05",
-      "strategy": 3.5686,
+      "strategy": 3.681,
       "buyhold": 2.0445
     },
     {
       "date": "2026-04-12",
-      "strategy": 3.5686,
+      "strategy": 3.681,
       "buyhold": 2.2325
     },
     {
       "date": "2026-04-26",
-      "strategy": 3.5905,
+      "strategy": 3.7035,
       "buyhold": 2.3864
     },
     {
       "date": "2026-05-03",
-      "strategy": 3.5905,
+      "strategy": 3.7035,
       "buyhold": 2.401
     },
     {
       "date": "2026-05-10",
-      "strategy": 3.5905,
+      "strategy": 3.7035,
       "buyhold": 2.5734
     },
     {
       "date": "2026-05-24",
-      "strategy": 3.8893,
+      "strategy": 4.0118,
       "buyhold": 2.6247
     },
     {
       "date": "2026-05-31",
-      "strategy": 3.8432,
+      "strategy": 3.9643,
       "buyhold": 2.8432
     },
     {
       "date": "2026-06-07",
-      "strategy": 3.762,
+      "strategy": 3.8805,
       "buyhold": 2.8095
     },
     {
       "date": "2026-06-21",
-      "strategy": 3.6148,
+      "strategy": 3.7286,
       "buyhold": 2.9569
     },
     {
       "date": "2026-06-28",
-      "strategy": 3.7989,
+      "strategy": 3.9185,
       "buyhold": 2.8412
     },
     {
       "date": "2026-07-05",
-      "strategy": 3.7094,
+      "strategy": 3.8263,
       "buyhold": 2.9858
     },
     {
       "date": "2026-07-19",
-      "strategy": 3.7094,
+      "strategy": 3.8263,
       "buyhold": 2.8093
     },
     {
       "date": "2026-07-26",
-      "strategy": 3.7094,
+      "strategy": 3.8263,
       "buyhold": 2.8701
     },
     {
       "date": "2026-08-02",
-      "strategy": 3.7094,
+      "strategy": 3.8263,
       "buyhold": 2.9026
     },
     {
       "date": "2026-08-16",
-      "strategy": 3.6484,
+      "strategy": 3.7633,
       "buyhold": 3.0028
     },
     {
       "date": "2026-08-23",
-      "strategy": 3.7286,
+      "strategy": 3.8461,
       "buyhold": 2.9534
     },
     {
       "date": "2026-08-30",
-      "strategy": 3.7617,
+      "strategy": 3.8802,
       "buyhold": 3.0183
     },
     {
       "date": "2026-09-13",
-      "strategy": 3.8368,
+      "strategy": 3.9577,
       "buyhold": 3.0127
     },
     {
       "date": "2026-09-20",
-      "strategy": 3.9259,
+      "strategy": 4.0496,
       "buyhold": 3.0728
     },
     {
       "date": "2026-09-27",
-      "strategy": 3.9399,
+      "strategy": 4.064,
       "buyhold": 3.1442
     },
     {
       "date": "2026-10-11",
-      "strategy": 3.9399,
+      "strategy": 4.064,
       "buyhold": 3.2041
     },
     {
       "date": "2026-10-18",
-      "strategy": 3.9399,
+      "strategy": 4.064,
       "buyhold": 3.0382
     },
     {
       "date": "2026-10-25",
-      "strategy": 3.9399,
+      "strategy": 4.064,
       "buyhold": 2.9797
     },
     {
       "date": "2026-11-08",
-      "strategy": 3.9399,
+      "strategy": 4.064,
       "buyhold": 2.6262
     },
     {
       "date": "2026-11-15",
-      "strategy": 3.9399,
+      "strategy": 4.064,
       "buyhold": 2.9102
     },
     {
       "date": "2026-11-22",
-      "strategy": 3.9399,
+      "strategy": 4.064,
       "buyhold": 2.3977
     }
   ],
   "model_comparison": [
     {
       "name": "LogisticRegression",
-      "cv_acc": 51.0,
+      "cv_acc": 50.5,
       "val_acc": 54.5,
       "test_acc": 62.6,
       "is_best": true
     },
     {
       "name": "RandomForest",
-      "cv_acc": 49.0,
-      "val_acc": 52.6,
+      "cv_acc": 47.6,
+      "val_acc": 50.2,
       "test_acc": 45.5,
       "is_best": false
     },
     {
       "name": "GradientBoosting",
-      "cv_acc": 53.3,
-      "val_acc": 46.0,
+      "cv_acc": 51.4,
+      "val_acc": 47.4,
       "test_acc": 36.0,
       "is_best": false
     }
