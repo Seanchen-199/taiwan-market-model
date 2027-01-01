@@ -1,15 +1,15 @@
 {
-  "updated_at": "2027/01/01 07:45",
-  "updated_ts": 1798789547,
+  "updated_at": "2027/01/01 15:57",
+  "updated_ts": 1798819053,
   "source": {
     "yahoo": "Yahoo Finance (yfinance)",
     "twse": "台灣證交所",
     "taifex": "台灣期交所"
   },
-  "etf_0050_price": NaN,
-  "etf_0050_change": NaN,
-  "etf_006208_price": NaN,
-  "etf_006208_change": NaN,
+  "etf_0050_price": 90.9,
+  "etf_0050_change": -0.66,
+  "etf_006208_price": 204.15,
+  "etf_006208_change": -0.85,
   "usd_twd": 33.067,
   "twd_trend": "貶值",
   "score_usd_twd": 2.3,
